@@ -1,0 +1,8 @@
+{
+  "name": "gyeonggi-3d-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "경기도 31개 시·군 인구 3D 지도 (Three.js)",
+  "scripts": { "build": "node build.js" },
+  "devDependencies": { "esbuild": "^0.24.0", "three": "0.170.0" }
+}
